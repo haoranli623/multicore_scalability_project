@@ -1,0 +1,6 @@
+Per-benchmark best scaling
+benchmark,mode,best_threads,best_measured_total_speedup,best_measured_kernel_speedup,best_predicted_speedup,best_error_total_pct
+compute_bound,none,64,70.7270,70.7962,61.8773,12.5126
+memory_bound,none,32,3.8301,17.1070,4.2034,9.7486
+sync_heavy,atomic,1,1.0000,1.0000,1.0000,0.0000
+sync_heavy,barrier,1,1.0000,1.0000,1.0000,0.0000

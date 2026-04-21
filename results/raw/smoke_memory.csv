@@ -1,0 +1,4 @@
+benchmark,mode,size,iters,repeats,threads,sync_frequency,runtime_sec,total_runtime_sec,serial_overhead_sec,checksum
+memory_bound,none,200000,4,1,1,0,0.016501075,0.032418668,0.015917593,4.232481081793e+06
+memory_bound,none,200000,4,1,1,0,0.017492386,0.055461595,0.037969209,4.232481081793e+06
+memory_bound,none,200000,4,1,1,0,0.013895487,0.045071975,0.031176488,4.232481081793e+06

@@ -1,0 +1,4 @@
+benchmark,mode,size,iters,repeats,threads,sync_frequency,runtime_sec,total_runtime_sec,serial_overhead_sec,checksum
+sync_heavy,barrier,5000,5,1,2,20,0.003843632,0.003845162,0.000001530,3.022528148405e+00
+sync_heavy,barrier,5000,5,1,2,20,0.025205400,0.025206572,0.000001172,3.022528148405e+00
+sync_heavy,barrier,5000,5,1,2,20,0.006150165,0.006150976,0.000000811,3.022528148405e+00
